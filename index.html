@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tawhidul Islam | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.12.0/dist/cdn.min.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="project.css">
+
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+<nav class="bg-white shadow fixed w-full z-10">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex justify-between items-center h-16">
+
+      <!-- Logo -->
+      <a href="#" class="text-2xl font-bold">PORTFOLIO</a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-4">
+        <a href="#home" class="hover:text-blue-500">Home</a>
+        <a href="#skills" class="hover:text-blue-500">Skills</a>
+        <a href="#projects" class="hover:text-blue-500">Projects</a>
+        <a href="#contact" class="hover:text-blue-500">Contact</a>
+        <a href="cv.pdf" download class="bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600">Download CV</a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <div class="md:hidden flex items-center relative">
+        <!-- Wrapper for peer -->
+        <div class="relative">
+          <input type="checkbox" id="menu-toggle" class="hidden peer" />
+          <label for="menu-toggle" class="cursor-pointer block">
+            <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </label>
+
+          <!-- Mobile Menu -->
+          <div class="absolute Rights-8 mt-2 mx-auto w-64 bg-white border rounded shadow-md flex-col hidden peer-checked:flex z-20">
+            <a href="#home" class="block  hover:bg-blue-300 rounded">Home</a>
+            <a href="#skills" class="block hover:bg-blue-300 rounded">Skills</a>
+            <a href="#projects" class="block hover:bg-blue-300 rounded">Projects</a>
+            <a href="#contact" class="block hover:bg-blue-300 rounded">Contact</a>
+            <a href="cv.pdf" download class="block bg-blue-500 text-white hover:bg-blue-600 ">Download CV </a>
+  
+        </div>
+      </div>
+
+    </div>
+  </div>
+</nav>
+
+<!-- 
+  <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse"
+    data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false"
+    aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+
+  <nav class="bg-white shadow fixed w-full z-10">
+    <div class="max-w-6xl mx-auto px-4" id="navbarTogglerDemo02">
+      <div class="flex justify-between items-center h-16">
+        <a href="#" class="text-2xl font-bold">PORTFOLIO</a>
+        <div class="space-x-4 hidden md:flex">
+          <a href="#home" class="hover:text-blue-500">Home</a>
+          <a href="#skills" class="hover:text-blue-500">Skills</a>
+          <a href="#projects" class="hover:text-blue-500">Projects</a>
+          <a href="#contact" class="hover:text-blue-500">Contact</a>
+          <a href="cv.pdf" download class="bg-blue-500 text-white px-4 py-1 rounded hover:bg-blue-600">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </nav> -->
+
+  <!-- Home Section -->
+  <section id="home" class="h-screen flex flex-col md:flex-row items-center justify-center pt-16 px-4">
+    <div class="text-center md:text-left fade-slide">
+      <h1 class="text-4xl font-bold mb-4">MD.TAWHIDUL ISLAM</h1>
+      <h3 class="text-xl mb-4">Full Stack Developer</h3>
+      <p class="mb-6">Problem solver | Web Developer | Tech Enthusiast</p>
+
+
+
+
+      <!--  -->
+      <div class="d-flex">
+        <div>
+          <a href="cv.pdf" download class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600">Download CV</a>
+        </div>
+        <div class="d-flex">
+          <a href="https://github.com/tawhidul-33">
+            <img class="mx-2 clr " src="img/svg.png">
+          </a>
+          <a href="//www.linkedin.com/in/tawhidul-islam33/
+">
+            <img class="mx-2 clr" src="img/Vector.png">
+          </a>
+          <a href="#">
+            <img class="mx-2 clr" src="img/svg (1).png">
+          </a>
+
+        </div>
+      </div>
+
+      <!--  -->
+
+    </div>
+    <div class="mt-6 md:mt-0 md:ml-12 fade-slide">
+      <img src="img/myFormal.jpg" alt="Profile" class="w-64 h-64 rounded-full shadow-lg mx-auto">
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="max-w-6xl mx-auto px-4 py-20">
+    <h2
+      class="text-3xl font-bold text-center mb-10 border border-gray-300 bg-pink-300 rounded shadow-lg bg-white-200  ">
+      Skills</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+      <!-- Technical Skills -->
+      <div class="bg-white p-6 rounded shadow ">
+        <h3 class="text-xl font-semibold mb-4 ">Technical Skills :</h3>
+        <ul class="list-disc list-inside">
+          <li class="bg-blue-200 rnd">HTML5, CSS3, JavaScript</li>
+          <li class="bg-indigo-100 ">Bootstrap, TailwindCSS, React</li>
+          <li class="bg-purple-200 ">Python, Django</li>
+          <li class="bg-teal-200 ">MySQL, PostgreSQL</li>
+          <li class="bg-orange-200 rnb">Git & GitHub</li>
+        </ul>
+      </div>
+      <!-- Soft Skills -->
+      <div class="bg-white p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-4 ">Soft Skills :</h3>
+        <ul class="list-disc list-inside">
+          <li class="bg-orange-200 rnd">Communication Skills</li>
+          <li class="bg-teal-200 ">Teamwork & Collaboration</li>
+          <li class="bg-purple-200 ">Problem Solving</li>
+          <li class="bg-blue-200 ">Time Management</li>
+          <li class="bg-indigo-100 ">Leadership</li>
+          <li class="bg-pink-200 ">Conflict Resolution</li>
+          <li class="bg-yellow-200 rnb">Work Ethic</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10 border bg-teal-400 rounded-full pb-2">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Project Card -->
+
+      <!-- Project Card 1-->
+      <div class="bg-white p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">Drink Search & Cart Project</h3>
+        <h5>🛠️Technologies Used</h5><br>
+        <ul class="list-disc list-inside">
+          <ul>
+            <pre>   ✅ HTML5</pre>
+          </ul>
+          <ul>
+            <pre>   ✅ CSS3</pre>
+          </ul>
+          <ul>
+            <pre>   ✅ Bootstrap (for modal only)</pre>
+            </lu>
+            <ul>
+              <pre>   ✅ TheCocktailDB API</pre>
+            </ul>
+          </ul>
+
+          <button type="button" class="bg-blue-400 text-white px-4 py-2 rounded hover:bg-blue-600 mt-4"
+            data-bs-toggle="modal" data-bs-target="#projectModal" onclick="showProject(
+    'Drink Search & Cart Project',
+    `<p>A simple JavaScript web app that allows users to search for drinks from the <b>TheCocktailDB API</b>, view details in a modal, and add them to a shopping cart with a limit of 6 items.</p>
+    <br>
+
+    <br>
+    <p><a href='https://tawhidul-33.github.io/Drink-Search-project-With-API/' target='_blank' class='bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 mt-4'>Live Site: Click Here</a></p>`
+  )">
+            Details
+          </button>
+      </div>
+
+      <!-- Modal -->
+      <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalTitle">Project Title</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="modalBody">
+              <!-- JS will inject content here -->
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        function showProject(title, content) {
+          document.getElementById('modalTitle').innerText = title;
+          document.getElementById('modalBody').innerHTML = content;
+        }
+      </script>
+
+
+      <!-- Project Card 2-->
+      <div class="bg-white p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">Task Management Project</h3>
+        <h5>🛠️Technologies Used</h5><br>
+        <ul class="list-disc list-inside">
+          <ul>
+            <pre>   ✅ HTML5</pre>
+          </ul>
+          <ul>
+            <pre>   ✅ CSS3</pre>
+          </ul>
+          <ul>
+            <pre>   ✅ TailwindCSS</pre>
+            </lu>
+            <ul>
+              <pre>   ✅ Python</pre>
+            </ul>
+            <ul>
+              <pre>   ✅ Django</pre>
+            </ul>
+            <ul>
+              <pre>   ✅ PostgreSQL</pre>
+            </ul>
+          </ul>
+
+          <button type="button" class="bg-blue-400 text-white px-4 py-2 rounded hover:bg-blue-600 mt-4"
+            data-bs-toggle="modal" data-bs-target="#projectModal" onclick="showProject(
+    'Task Management Project',
+    `<p>This project is a Task Management System, where users can create, update, and delete their own tasks, while the admin has full control over managing the entire system. The design is built using HTML, CSS, and TailwindCSS, and the backend is developed with the Django (Python framework). For data storage and management, PostgreSQL is used as the database.</p>
+    <br>
+
+    <br>
+    <p><a href=''class='bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 mt-4'>Live Site: Click Here</a></p>`
+  )">
+            Details
+          </button>
+      </div>
+
+      <!-- Modal -->
+      <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalTitle">Project Title</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="modalBody">
+              <!-- JS will inject content here -->
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        function showProject(title, content) {
+          document.getElementById('modalTitle').innerText = title;
+          document.getElementById('modalBody').innerHTML = content;
+        }
+      </script>
+
+
+      <!-- Project Card 3-->
+      <div class="bg-white p-6 rounded shadow">
+        <h3 class="text-xl font-semibold mb-2">Dashbord User-panel</h3>
+        <h5>🛠️Technologies Used</h5><br>
+        <ul class="list-disc list-inside">
+          <ul>
+            <pre>   ✅ HTML5</pre>
+          </ul>
+          <ul>
+            <pre>   ✅ TailwindCSS</pre>
+          </ul>
+        </ul>
+
+        <button type="button" class="bg-blue-400 text-white px-4 py-2 rounded hover:bg-blue-600 mt-4"
+          data-bs-toggle="modal" data-bs-target="#projectModal" onclick="showProject(
+    'User-panel Dashbord ',
+    `<p>The User Panel Dashboard is designed using HTML5 for structure and TailwindCSS for responsive styling. It provides an easy-to-use interface where users can manage their personal tasks efficiently.</p>
+    <br>
+
+    <br>
+    <p><a href='https://tawhidul-33.github.io/Dashbord-User-panel-with-Tailwind/' target='_blank' class='bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 mt-4'>Live Site: Click Here</a></p>`
+  )">
+          Details
+        </button>
+      </div>
+
+      <!-- Modal -->
+      <div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="modalTitle">Project Title</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="modalBody">
+              <!-- JS will inject content here -->
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <script>
+        function showProject(title, content) {
+          document.getElementById('modalTitle').innerText = title;
+          document.getElementById('modalBody').innerHTML = content;
+        }
+      </script>
+
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-2xl mx-auto px-4 py-16">
+    <h2 class="text-3xl font-bold text-center mb-10 border border-gray-300 max-w-2xl bg-cyan-400 rounded">Contact Me
+    </h2>
+    <form class="bg-white p-6 rounded shadow space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border border-gray-300 px-3 py-2 rounded" required>
+      <input type="email" placeholder="Your Email" class="w-full border border-gray-300 px-3 py-2 rounded" required>
+      <textarea placeholder="Your Message" class="w-full border border-gray-300 px-3 py-2 rounded" required></textarea>
+      <button type="submit" class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 w-full">Send
+        Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6">
+    © 2025 Md. Tawhidul Islam. All Rights Reserved.
+  </footer>
+
+  <!-- js cdn for bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
